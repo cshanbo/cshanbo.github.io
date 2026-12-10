@@ -22,6 +22,11 @@
 .review-venues dt {min-width:4.3em; font:650 .86rem/1.5 system-ui,sans-serif}
 .review-venues dd {margin:0; font-variant-numeric:tabular-nums}
 .review-venues small {white-space:nowrap; font-size:.83em}
+.profile-links .email-reveal {background:none; border:0; padding:0; margin:.2rem auto 0; color:var(--link); font:550 13px/1.75 var(--sans); cursor:pointer}
+.profile-links .email-reveal:hover {text-decoration:underline}
+.profile-links .email-reveal:focus-visible {outline:2px solid var(--link); outline-offset:4px}
+.profile-links .email-text {padding:0; color:var(--ink); font:400 13px/1.75 var(--sans)}
+@media(max-width:740px){.profile-links .email-reveal {display:inline; margin:0 0 0 .7rem}}
 @media(max-width:620px){.news {margin-top:22px} .news-list li {grid-template-columns:minmax(0,1fr); gap:2px} .review-venues {grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -37,7 +42,7 @@
 </div>
  <div class="profile-links">
 <a href="https://scholar.google.com/citations?user=CYUBKN0AAAAJ&amp;hl=en">Google Scholar</a><span aria-hidden="true">·</span><a href="https://github.com/cshanbo">GitHub</a>
- <a class="email" href="mailto:cshanbo@gmail.com">cshanbo@gmail.com</a>
+ <button type="button" class="email email-reveal" id="email-reveal" aria-label="Show email address">Show email</button>
 </div>
 </header><main id="main">
   <section class="about" aria-labelledby="about-me"><h2 id="about-me">About me</h2>
@@ -50,11 +55,7 @@
 <ul class="news-list">
 <li>
 <time datetime="2026-11">Nov 2026</time>
-<p>We released <a href="https://seed.bytedance.com/en/posts/introducing-seed-audio-15-audio-creation-for-professional-production">Seed Audio 1.5</a>, expanding unified audio generation with video-referenced scoring, multi-track stem separation, and up to six-minute outputs for professional production.</p>
-</li>
-<li>
-<time datetime="2026-07">Jul 2026</time>
-<p>We released <a href="https://seed.bytedance.com/en/seedaudio1_0">Seed Audio 1.0</a>, a unified audio generation model covering multi-speaker dialogue, sound effects, ambience, and music.</p>
+<p>We released <a href="https://seed.bytedance.com/en/seedaudio1_5">Seed Audio 1.5</a>, a unified audio creation model for professional production that conditions on text, audio, and video references and supports video dubbing across 30+ languages. It also introduces flexible, prompt-guided multi-track separation and up to six-minute generation with fine-grained timestamp control across speech, music, sound effects, and ambience.</p>
 </li>
 <li>
 <time datetime="2025-07">Jul 2025</time>
@@ -170,5 +171,18 @@
 </section>
 </main>
 </div>
+<script>
+(function(){
+  var btn = document.getElementById("email-reveal");
+  if (!btn) return;
+  btn.addEventListener("click", function(){
+    var text = String.fromCharCode(99,115,104,97,110,98,111,32,91,97,116,93,32,103,109,97,105,108,32,91,100,111,116,93,32,99,111,109);
+    var span = document.createElement("span");
+    span.className = "email email-text";
+    span.textContent = text;
+    btn.replaceWith(span);
+  });
+})();
+</script>
 </body>
 </html>
