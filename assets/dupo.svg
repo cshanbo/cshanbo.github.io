@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="115" viewBox="0 0 180 115" role="img" aria-labelledby="title desc">
+  <title id="title">Self-verification</title>
+  <desc id="desc">Generate answers, then use each answer and the known input to recover a hidden part. A closer match earns a higher reward.</desc>
+  <!-- Original schematic based on She et al., section 3.2. https://proceedings.iclr.cc/paper_files/paper/2026/hash/332aa4b65f636f7187982ae5bb16e50a-Abstract-Conference.html -->
+  <rect width="180" height="115" fill="#f0edf7"/>
+  <g fill="#51416f" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="90" y="19" font-size="15" font-weight="bold">Self-verification</text>
+    <g stroke="#795e9b" stroke-width="1.5" stroke-linejoin="round" fill="white">
+      <path d="M12 34h23l8 8v35H12Z M35 34v8h8"/>
+      <path d="M18 47h19m-19 5h13" stroke-linecap="round"/>
+      <rect x="18" y="57" width="19" height="15" rx="2" fill="#e5dbf3" stroke-dasharray="3 2" stroke-width="1.2"/>
+      <rect x="137" y="33" width="31" height="20" rx="3"/>
+      <rect x="137" y="59" width="31" height="20" rx="3"/>
+      <path d="M51 47h77M129 66H52"/>
+      <path d="m123 43 7 4-7 4ZM57 62l-7 4 7 4Z" fill="#795e9b"/>
+    </g>
+    <g font-size="14" font-weight="bold">
+      <text x="27.5" y="69.5">?</text>
+      <text x="152.5" y="48">A</text>
+      <text x="152.5" y="74">B</text>
+    </g>
+    <g font-size="13">
+      <text x="90" y="40">Generate</text>
+      <text x="90" y="81">Recover</text>
+    </g>
+    <text x="90" y="104" font-size="13" font-weight="bold">Prefer the closer match</text>
+  </g>
+</svg>

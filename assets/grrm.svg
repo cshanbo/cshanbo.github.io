@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="115" viewBox="0 0 180 115" role="img" aria-labelledby="title desc">
+  <title id="title">Joint ranking</title>
+  <desc id="desc">Three translations are compared as a group. An illustrative ranking is B ahead of A ahead of C.</desc>
+  <!-- Original schematic based on Yang et al., section 2.4. https://aclanthology.org/2026.emnlp-main.2283/ -->
+  <rect width="180" height="115" fill="#eaf2f9"/>
+  <g fill="#21486d" font-family="Arial, sans-serif" text-anchor="middle" font-weight="bold">
+    <text x="90" y="19" font-size="15">Joint ranking</text>
+    <g stroke="#48769a" stroke-width="1.4" stroke-linejoin="round" fill="white">
+      <path id="sheet" d="M19 28h23l8 8v28H19Z M42 28v8h8"/>
+      <use href="#sheet" x="55.5" fill="#cbe2f5" stroke="#245d8e"/>
+      <use href="#sheet" x="111"/>
+      <path d="M26 51h17m-17 6h12M81.5 51h17m-17 6h15M137 51h17m-17 6h10" stroke-linecap="round"/>
+      <path d="M34.5 70v6h111v-6M90 70v14" fill="none"/>
+      <path d="m86 81 4 5 4-5" fill="#48769a"/>
+    </g>
+    <g font-size="15">
+      <text x="34.5" y="46">A</text>
+      <text x="90" y="46">B</text>
+      <text x="145.5" y="46">C</text>
+    </g>
+    <g font-size="17">
+      <text x="47" y="105">B</text>
+      <text x="90" y="105">A</text>
+      <text x="133" y="105">C</text>
+    </g>
+    <path d="m64 94 9 5-9 5m43-10 9 5-9 5" fill="none" stroke="#48769a" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+</svg>
