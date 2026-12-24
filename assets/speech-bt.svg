@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="115" viewBox="0 0 180 115" role="img" aria-labelledby="title desc">
+  <title id="title">Speech back-translation</title>
+  <desc id="desc">A text-to-speech model fine-tuned on up to 100 hours of transcribed speech synthesizes over 10,000 hours of speech from text.</desc>
+  <!-- Schematic based on Wang et al., Figure 1. https://aclanthology.org/2025.emnlp-main.629/ -->
+  <rect width="180" height="115" fill="#eaf5f4"/>
+  <g font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">
+    <g fill="#214e7c" font-size="15">
+      <text x="34" y="21">Real</text>
+      <text x="34" y="104">≤100 h</text>
+      <path stroke="#316da4" stroke-width="3.2" stroke-linecap="round"
+            d="M11 56v4 M16 53v10 M21 47v22 M26 42v32 M31 51v14 M36 55v6 M41 49v18 M46 45v26 M51 52v12 M56 56v4"/>
+    </g>
+    <g fill="#365566">
+      <text x="83" y="52" font-size="14">TTS</text>
+      <path d="M65 63h35m-7-6 7 6-7 6" stroke="#496979" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <g fill="#09675d" font-size="15">
+      <text x="140" y="21">Synthetic</text>
+      <text x="140" y="104">&gt;10,000 h</text>
+      <g stroke="#178779" stroke-width="2.6" stroke-linecap="round">
+        <path d="M112 36v2 M116 34v6 M120 31v12 M124 29v16 M128 33v8 M132 35v4 M136 36v2 M140 33v8 M144 31v12 M148 34v6 M152 36v2 M156 33v8 M160 32v10 M164 35v4 M168 36v2"/>
+        <path d="M112 57v2 M116 53v10 M120 55v6 M124 57v2 M128 54v8 M132 51v14 M136 53v10 M140 56v4 M144 55v6 M148 52v12 M152 50v16 M156 54v8 M160 56v4 M164 55v6 M168 57v2"/>
+        <path d="M112 78v2 M116 76v6 M120 74v10 M124 77v4 M128 78v2 M132 75v8 M136 72v14 M140 74v10 M144 77v4 M148 78v2 M152 75v8 M156 72v14 M160 74v10 M164 76v6 M168 78v2"/>
+      </g>
+    </g>
+  </g>
+</svg>
